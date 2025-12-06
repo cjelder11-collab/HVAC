@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Add Equation</h2>
+  <form method="post" action="/equations/add">
+    <label>Name:<br><input name="name" required /></label><br>
+    <label>Formula (human readable):<br><input name="formula" required /></label><br>
+    <label>Expression (optional):<br><input name="expression" /></label><br>
+    <label>Description:<br><textarea name="description"></textarea></label><br>
+    <button type="submit">Save</button>
+  </form>
+{% endblock %}

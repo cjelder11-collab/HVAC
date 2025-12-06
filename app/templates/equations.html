@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Equations</h2>
+  <table>
+    <tr><th>Name</th><th>Formula</th><th>Description</th></tr>
+    {% for eq in equations %}
+      <tr>
+        <td>{{ eq.name }}</td>
+        <td><code>{{ eq.formula }}</code></td>
+        <td>{{ eq.description or "" }}</td>
+      </tr>
+    {% else %}
+      <tr><td colspan="3">No equations yet</td></tr>
+    {% endfor %}
+  </table>
+{% endblock %}
